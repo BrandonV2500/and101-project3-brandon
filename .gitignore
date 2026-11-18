@@ -1,0 +1,50 @@
+# Built application files
+*.apk
+*.apks
+*.aab
+
+# Files for LINT
+lint/output/
+
+# Generated files
+gradle-app.setting
+.gradle/
+/build/
+**/build/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Log Files
+*.log
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Android Studio captures
+captures/
+
+# IntelliJ related files
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usageStatistics.xml
+.idea/dictionaries
+.idea/codeStyles/
+.idea/inspectionProfiles/
+.idea/gradle.xml
+.idea/libraries/
+.idea/caches/
+.idea/modules.xml
+.idea/assetWizardSettings.xml
+.idea/navEditor.xml
+
+# IDE - Mac specific
+.DS_Store
+
+# C++ native builds
+.externalNativeBuild/
+.cxx/
+
+# Top-level .class files
+*.class
