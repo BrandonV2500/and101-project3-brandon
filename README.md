@@ -24,7 +24,11 @@ The following **optional** features are implemented:
 
 Here's a reproduction of a video demo of the app:
 
-<img src='[Your GIF link here]' title='Video Demo' width='' alt='Video Demo' />
+[View Video Demo](https://imgur.com/a/HjAAbsc)
+
+<a href="https://imgur.com/a/HjAAbsc">
+  <img src="https://imgur.com/a/HjAAbsc" title="Video Demo" width="275" alt="Video Demo" />
+</a>
 
 <!-- Recommended size for mobile app GIF: 275x545 or similar aspect ratio -->
 
