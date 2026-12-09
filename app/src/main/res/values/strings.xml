@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">DoggoLingo</string>
+    <string name="title_choose_goal">Choose your daily goal</string>
+    <string name="subtitle_goal">How serious are you about learning Doggo Lingo?</string>
+    <string name="goal_pawsome">Pawsome</string>
+    <string name="goal_pawsome_desc">5 min / day</string>
+    <string name="goal_bark">Bark</string>
+    <string name="goal_bark_desc">10 min / day</string>
+    <string name="goal_howl">Howl</string>
+    <string name="goal_howl_desc">15 min / day</string>
+    <string name="goal_alpha">Alpha</string>
+    <string name="goal_alpha_desc">20 min / day</string>
+    <string name="btn_continue">CONTINUE</string>
+    <string name="goal_selected_toast">Selected goal: %1$s (%2$s)</string>
 </resources>
