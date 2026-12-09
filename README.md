@@ -4,7 +4,7 @@ Submitted by: **Brandon Vargas**
 
 DoggoLingo is an Android app inspired by Duolingo's daily-goal selection screen, featuring a fun dog-themed interface where users can select daily learning goals ranging from Pawsome to Alpha.
 
-Time spent: **[3]** hours spent in total
+Time spent: **[2]** hours spent in total
 
 ## Required Features
 
